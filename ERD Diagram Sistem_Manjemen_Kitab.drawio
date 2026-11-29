@@ -1,0 +1,759 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rG-Ygl6yoznKJ4M5IeZY">
+    <mxGraphModel dx="1094" dy="649" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="kategori_kitab" mermaidId="n:kategori_kitab" mermaidBaseStyle="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=16;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="kategori_kitab" id="Bi3w7TKlZxW8mks8DcLI-317">
+          <mxCell parent="1" style="shape=table;startSize=40;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=14;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" vertex="1">
+            <mxGeometry height="161" width="286" x="600" y="70" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-318" parent="Bi3w7TKlZxW8mks8DcLI-317" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="41" width="286" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-319" parent="Bi3w7TKlZxW8mks8DcLI-318" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="PK" vertex="1">
+          <mxGeometry height="41" width="43" as="geometry">
+            <mxRectangle height="41" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-320" parent="Bi3w7TKlZxW8mks8DcLI-318" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="41" width="114" x="43" as="geometry">
+            <mxRectangle height="41" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-321" parent="Bi3w7TKlZxW8mks8DcLI-318" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_kategori" vertex="1">
+          <mxGeometry height="41" width="129" x="157" as="geometry">
+            <mxRectangle height="41" width="129" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-322" parent="Bi3w7TKlZxW8mks8DcLI-317" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="286" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-323" parent="Bi3w7TKlZxW8mks8DcLI-322" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="UK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-324" parent="Bi3w7TKlZxW8mks8DcLI-322" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(50)" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-325" parent="Bi3w7TKlZxW8mks8DcLI-322" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="nama_kategori" vertex="1">
+          <mxGeometry height="40" width="129" x="157" as="geometry">
+            <mxRectangle height="40" width="129" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-326" parent="Bi3w7TKlZxW8mks8DcLI-317" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="286" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-327" parent="Bi3w7TKlZxW8mks8DcLI-326" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-328" parent="Bi3w7TKlZxW8mks8DcLI-326" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="TEXT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-329" parent="Bi3w7TKlZxW8mks8DcLI-326" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="deskripsi" vertex="1">
+          <mxGeometry height="40" width="129" x="157" as="geometry">
+            <mxRectangle height="40" width="129" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="kitab" mermaidId="n:kitab" mermaidBaseStyle="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=16;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;fillColor=#ECFEFF;strokeColor=#22D3EE;fontColor=#28253D;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="kitab" id="Bi3w7TKlZxW8mks8DcLI-330">
+          <mxCell parent="1" style="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=14;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" vertex="1">
+            <mxGeometry height="521" width="287" x="630" y="310" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-484" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-485" parent="Bi3w7TKlZxW8mks8DcLI-484" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="PK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-486" parent="Bi3w7TKlZxW8mks8DcLI-484" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-487" parent="Bi3w7TKlZxW8mks8DcLI-484" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_kitab" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-335" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-336" parent="Bi3w7TKlZxW8mks8DcLI-335" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="UK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-337" parent="Bi3w7TKlZxW8mks8DcLI-335" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(20)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-338" parent="Bi3w7TKlZxW8mks8DcLI-335" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="kode_kitab" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-339" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-340" parent="Bi3w7TKlZxW8mks8DcLI-339" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="FK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-341" parent="Bi3w7TKlZxW8mks8DcLI-339" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-342" parent="Bi3w7TKlZxW8mks8DcLI-339" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_kategori" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-343" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-344" parent="Bi3w7TKlZxW8mks8DcLI-343" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-345" parent="Bi3w7TKlZxW8mks8DcLI-343" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(150)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-346" parent="Bi3w7TKlZxW8mks8DcLI-343" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="judul_kitab" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-347" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-348" parent="Bi3w7TKlZxW8mks8DcLI-347" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-349" parent="Bi3w7TKlZxW8mks8DcLI-347" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(100)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-350" parent="Bi3w7TKlZxW8mks8DcLI-347" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="pengarang" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-351" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-352" parent="Bi3w7TKlZxW8mks8DcLI-351" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-353" parent="Bi3w7TKlZxW8mks8DcLI-351" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(100)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-354" parent="Bi3w7TKlZxW8mks8DcLI-351" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="penerbit" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-355" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-356" parent="Bi3w7TKlZxW8mks8DcLI-355" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-357" parent="Bi3w7TKlZxW8mks8DcLI-355" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="YEAR" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-358" parent="Bi3w7TKlZxW8mks8DcLI-355" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="tahun_terbit" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-359" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-360" parent="Bi3w7TKlZxW8mks8DcLI-359" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-361" parent="Bi3w7TKlZxW8mks8DcLI-359" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-362" parent="Bi3w7TKlZxW8mks8DcLI-359" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="stok_total" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-363" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-364" parent="Bi3w7TKlZxW8mks8DcLI-363" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-365" parent="Bi3w7TKlZxW8mks8DcLI-363" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-366" parent="Bi3w7TKlZxW8mks8DcLI-363" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="stok_tersedia" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-367" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-368" parent="Bi3w7TKlZxW8mks8DcLI-367" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-369" parent="Bi3w7TKlZxW8mks8DcLI-367" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(30)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-370" parent="Bi3w7TKlZxW8mks8DcLI-367" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="lokasi_rak" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-371" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="439" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-372" parent="Bi3w7TKlZxW8mks8DcLI-371" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-373" parent="Bi3w7TKlZxW8mks8DcLI-371" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(255)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-374" parent="Bi3w7TKlZxW8mks8DcLI-371" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="cover_gambar" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-375" parent="Bi3w7TKlZxW8mks8DcLI-330" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="287" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-376" parent="Bi3w7TKlZxW8mks8DcLI-375" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-377" parent="Bi3w7TKlZxW8mks8DcLI-375" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-378" parent="Bi3w7TKlZxW8mks8DcLI-375" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="created_at" vertex="1">
+          <mxGeometry height="40" width="122" x="165" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="users" mermaidId="n:users" mermaidBaseStyle="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=16;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;fillColor=#FDF4FF;strokeColor=#E879F9;fontColor=#28253D;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="users" id="Bi3w7TKlZxW8mks8DcLI-379">
+          <mxCell parent="1" style="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=14;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" vertex="1">
+            <mxGeometry height="390" width="346" x="50" y="70" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-380" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-381" parent="Bi3w7TKlZxW8mks8DcLI-380" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="PK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-382" parent="Bi3w7TKlZxW8mks8DcLI-380" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-383" parent="Bi3w7TKlZxW8mks8DcLI-380" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_user" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-384" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-385" parent="Bi3w7TKlZxW8mks8DcLI-384" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="UK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-386" parent="Bi3w7TKlZxW8mks8DcLI-384" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-387" parent="Bi3w7TKlZxW8mks8DcLI-384" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="nis_nip" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-388" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="20" width="346" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-389" parent="Bi3w7TKlZxW8mks8DcLI-388" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="20" width="43" as="geometry">
+            <mxRectangle height="20" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-390" parent="Bi3w7TKlZxW8mks8DcLI-388" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(100)" vertex="1">
+          <mxGeometry height="20" width="122" x="43" as="geometry">
+            <mxRectangle height="20" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-391" parent="Bi3w7TKlZxW8mks8DcLI-388" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="nama_lengkap" vertex="1">
+          <mxGeometry height="20" width="181" x="165" as="geometry">
+            <mxRectangle height="20" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-392" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-393" parent="Bi3w7TKlZxW8mks8DcLI-392" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="UK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-394" parent="Bi3w7TKlZxW8mks8DcLI-392" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(50)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-395" parent="Bi3w7TKlZxW8mks8DcLI-392" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="username" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-396" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-397" parent="Bi3w7TKlZxW8mks8DcLI-396" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-398" parent="Bi3w7TKlZxW8mks8DcLI-396" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(255)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-399" parent="Bi3w7TKlZxW8mks8DcLI-396" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="password" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-400" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-401" parent="Bi3w7TKlZxW8mks8DcLI-400" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-402" parent="Bi3w7TKlZxW8mks8DcLI-400" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="ENUM" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-403" parent="Bi3w7TKlZxW8mks8DcLI-400" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="role (admin, santri)" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-404" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-405" parent="Bi3w7TKlZxW8mks8DcLI-404" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-406" parent="Bi3w7TKlZxW8mks8DcLI-404" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(50)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-407" parent="Bi3w7TKlZxW8mks8DcLI-404" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="kamar_asrama" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-408" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="346" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-409" parent="Bi3w7TKlZxW8mks8DcLI-408" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-410" parent="Bi3w7TKlZxW8mks8DcLI-408" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(15)" vertex="1">
+          <mxGeometry height="40" width="122" x="43" as="geometry">
+            <mxRectangle height="40" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-411" parent="Bi3w7TKlZxW8mks8DcLI-408" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="no_hp" vertex="1">
+          <mxGeometry height="40" width="181" x="165" as="geometry">
+            <mxRectangle height="40" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-412" parent="Bi3w7TKlZxW8mks8DcLI-379" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="51" width="346" y="339" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-413" parent="Bi3w7TKlZxW8mks8DcLI-412" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="51" width="43" as="geometry">
+            <mxRectangle height="51" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-414" parent="Bi3w7TKlZxW8mks8DcLI-412" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="51" width="122" x="43" as="geometry">
+            <mxRectangle height="51" width="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-415" parent="Bi3w7TKlZxW8mks8DcLI-412" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="created_at" vertex="1">
+          <mxGeometry height="51" width="181" x="165" as="geometry">
+            <mxRectangle height="51" width="181" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="transaksi_pinjam" mermaidId="n:transaksi_pinjam" mermaidBaseStyle="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=16;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="transaksi_pinjam" id="Bi3w7TKlZxW8mks8DcLI-416">
+          <mxCell parent="1" style="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=14;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" vertex="1">
+            <mxGeometry height="479" width="561" x="1160" y="70" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-417" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-418" parent="Bi3w7TKlZxW8mks8DcLI-417" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="PK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-419" parent="Bi3w7TKlZxW8mks8DcLI-417" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-420" parent="Bi3w7TKlZxW8mks8DcLI-417" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_transaksi" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-421" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-422" parent="Bi3w7TKlZxW8mks8DcLI-421" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="UK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-423" parent="Bi3w7TKlZxW8mks8DcLI-421" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-424" parent="Bi3w7TKlZxW8mks8DcLI-421" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="kode_transaksi" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-425" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-426" parent="Bi3w7TKlZxW8mks8DcLI-425" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="FK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-427" parent="Bi3w7TKlZxW8mks8DcLI-425" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-428" parent="Bi3w7TKlZxW8mks8DcLI-425" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_user" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-429" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-430" parent="Bi3w7TKlZxW8mks8DcLI-429" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="FK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-431" parent="Bi3w7TKlZxW8mks8DcLI-429" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-432" parent="Bi3w7TKlZxW8mks8DcLI-429" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_kitab" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-433" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-434" parent="Bi3w7TKlZxW8mks8DcLI-433" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-435" parent="Bi3w7TKlZxW8mks8DcLI-433" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-436" parent="Bi3w7TKlZxW8mks8DcLI-433" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="jumlah_pinjam" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-437" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-438" parent="Bi3w7TKlZxW8mks8DcLI-437" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-439" parent="Bi3w7TKlZxW8mks8DcLI-437" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="DATE" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-440" parent="Bi3w7TKlZxW8mks8DcLI-437" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="tanggal_pinjam" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-441" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-442" parent="Bi3w7TKlZxW8mks8DcLI-441" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-443" parent="Bi3w7TKlZxW8mks8DcLI-441" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="DATE" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-444" parent="Bi3w7TKlZxW8mks8DcLI-441" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="tanggal_jatuh_tempo" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-445" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-446" parent="Bi3w7TKlZxW8mks8DcLI-445" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-447" parent="Bi3w7TKlZxW8mks8DcLI-445" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="DATE" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-448" parent="Bi3w7TKlZxW8mks8DcLI-445" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="tanggal_kembali" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-449" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-450" parent="Bi3w7TKlZxW8mks8DcLI-449" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-451" parent="Bi3w7TKlZxW8mks8DcLI-449" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="ENUM" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-452" parent="Bi3w7TKlZxW8mks8DcLI-449" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="status (menunggu, dipinjam, dikembalikan, terlambat)" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-453" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-454" parent="Bi3w7TKlZxW8mks8DcLI-453" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-455" parent="Bi3w7TKlZxW8mks8DcLI-453" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="TEXT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-456" parent="Bi3w7TKlZxW8mks8DcLI-453" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="keterangan" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-457" parent="Bi3w7TKlZxW8mks8DcLI-416" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="561" y="439" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-458" parent="Bi3w7TKlZxW8mks8DcLI-457" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-459" parent="Bi3w7TKlZxW8mks8DcLI-457" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="TIMESTAMP" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-460" parent="Bi3w7TKlZxW8mks8DcLI-457" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="created_at" vertex="1">
+          <mxGeometry height="40" width="404" x="157" as="geometry">
+            <mxRectangle height="40" width="404" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-466" parent="1" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="" vertex="1">
+          <mxGeometry height="21" x="180" y="780" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="kategori_kitab" mermaidId="n:kategori_kitab" mermaidBaseStyle="shape=table;startSize=39.75;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=16;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="kategori_kitab" id="Bi3w7TKlZxW8mks8DcLI-468">
+          <mxCell parent="1" style="shape=table;startSize=40;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontSize=14;fontFamily=Recursive;strokeWidth=2;align=center;resizeLast=1;html=1;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" vertex="1">
+            <mxGeometry height="161" width="286" x="50" y="670" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-469" parent="Bi3w7TKlZxW8mks8DcLI-468" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="41" width="286" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-470" parent="Bi3w7TKlZxW8mks8DcLI-469" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="PK" vertex="1">
+          <mxGeometry height="41" width="43" as="geometry">
+            <mxRectangle height="41" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-471" parent="Bi3w7TKlZxW8mks8DcLI-469" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="INT" vertex="1">
+          <mxGeometry height="41" width="114" x="43" as="geometry">
+            <mxRectangle height="41" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-472" parent="Bi3w7TKlZxW8mks8DcLI-469" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="id_kategori" vertex="1">
+          <mxGeometry height="41" width="129" x="157" as="geometry">
+            <mxRectangle height="41" width="129" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-473" parent="Bi3w7TKlZxW8mks8DcLI-468" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="286" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-474" parent="Bi3w7TKlZxW8mks8DcLI-473" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="UK" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-475" parent="Bi3w7TKlZxW8mks8DcLI-473" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="VARCHAR(50)" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-476" parent="Bi3w7TKlZxW8mks8DcLI-473" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="nama_kategori" vertex="1">
+          <mxGeometry height="40" width="129" x="157" as="geometry">
+            <mxRectangle height="40" width="129" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-477" parent="Bi3w7TKlZxW8mks8DcLI-468" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=1;strokeWidth=2;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=default;" vertex="1">
+          <mxGeometry height="40" width="286" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-478" parent="Bi3w7TKlZxW8mks8DcLI-477" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="-" vertex="1">
+          <mxGeometry height="40" width="43" as="geometry">
+            <mxRectangle height="40" width="43" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-479" parent="Bi3w7TKlZxW8mks8DcLI-477" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="TEXT" vertex="1">
+          <mxGeometry height="40" width="114" x="43" as="geometry">
+            <mxRectangle height="40" width="114" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-480" parent="Bi3w7TKlZxW8mks8DcLI-477" style="shape=partialRectangle;connectable=0;strokeWidth=2;fontFamily=Recursive;top=1;left=1;bottom=1;right=1;align=left;spacingLeft=8;overflow=hidden;fontSize=14;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;strokeColor=default;" value="deskripsi" vertex="1">
+          <mxGeometry height="40" width="129" x="157" as="geometry">
+            <mxRectangle height="40" width="129" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-488" edge="1" parent="1" source="Bi3w7TKlZxW8mks8DcLI-380" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.03;entryY=-0.112;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2169" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="129" />
+              <mxPoint x="520" y="384.52" />
+            </Array>
+            <mxPoint x="400" y="170" as="sourcePoint" />
+            <mxPoint x="628.6100000000001" y="384.52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-489" edge="1" parent="1" source="Bi3w7TKlZxW8mks8DcLI-473" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Bi3w7TKlZxW8mks8DcLI-363" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="490" as="sourcePoint" />
+            <mxPoint x="670" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-500" edge="1" parent="1" source="Bi3w7TKlZxW8mks8DcLI-343" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Bi3w7TKlZxW8mks8DcLI-429" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1060" y="490" as="sourcePoint" />
+            <mxPoint x="1110" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-501" edge="1" parent="1" source="Bi3w7TKlZxW8mks8DcLI-343" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Bi3w7TKlZxW8mks8DcLI-425" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1060" y="490" as="sourcePoint" />
+            <mxPoint x="1110" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bi3w7TKlZxW8mks8DcLI-504" edge="1" parent="1" source="Bi3w7TKlZxW8mks8DcLI-412" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.418;exitY=1.058;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="190.21231075697213" y="580" as="sourcePoint" />
+            <mxPoint x="195.79" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
