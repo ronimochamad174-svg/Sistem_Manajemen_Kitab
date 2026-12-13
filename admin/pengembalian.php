@@ -1,4 +1,4 @@
-gi<?php
+<?php
 // 1. Mulai sesi dan pasang keamanan khusus Admin
 session_start();
 if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
