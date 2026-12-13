@@ -1,0 +1,108 @@
+<?php
+session_start();
+// Cek session dan pastikan hanya 'santri' yang bisa mengakses
+if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'santri') {
+    header("Location: ../login.php");
+    exit();
+}
+
+require '../config.php';
+
+$id_user = $_SESSION['user_id'];
+$query   = "SELECT * FROM users WHERE id_user = $id_user";
+$result  = mysqli_query($koneksi, $query);
+$user    = mysqli_fetch_assoc($result);
+
+$file_foto   = "foto-profil-" . $id_user . ".jpeg";
+$foto_profil = file_exists($file_foto)
+    ? $file_foto . "?v=" . filemtime($file_foto)
+    : "https://ui-avatars.com/api/?name=" . urlencode($user['nama_lengkap']) . "&background=198754&color=fff";
+?>
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profil Santri - SiPinjam Kitab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-success mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="dashboard.php">&larr; Kembali ke Dashboard</a>
+        </div>
+    </nav>
+
+    <div class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <?php
+                if (isset($_SESSION['pesan'])) {
+                    echo '<div class="alert alert-success alert-dismissible fade show" role="alert">';
+                    echo htmlspecialchars($_SESSION['pesan']);
+                    echo '<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>';
+                    echo '</div>';
+                    unset($_SESSION['pesan']);
+                }
+                if (isset($_SESSION['pesan_error'])) {
+                    echo '<div class="alert alert-danger alert-dismissible fade show" role="alert">';
+                    echo htmlspecialchars($_SESSION['pesan_error']);
+                    echo '<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>';
+                    echo '</div>';
+                    unset($_SESSION['pesan_error']);
+                }
+                ?>
+
+                <div class="card shadow-sm">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">Profil Santri</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-md-5 text-center mb-3 mb-md-0">
+                                <img src="<?php echo $foto_profil; ?>" alt="Foto Profil" class="rounded-circle border mb-3" width="130" height="130" style="object-fit: cover;">
+
+                                <form action="proses-foto.php" method="POST" enctype="multipart/form-data">
+                                    <div class="mb-2 text-start">
+                                        <label class="form-label small fw-bold">Ganti Foto Profil</label>
+                                        <input type="file" class="form-control form-control-sm" name="foto_profil" accept=".jpg,.jpeg,.png" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-success btn-sm w-100">Simpan Foto</button>
+                                </form>
+                            </div>
+
+                            <div class="col-md-7">
+                                <h5 class="text-success">Data Santri</h5>
+                                <table class="table table-borderless table-sm">
+                                    <tr>
+                                        <td width="130">Nama Lengkap</td>
+                                        <td>: <strong><?php echo htmlspecialchars($user['nama_lengkap']); ?></strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td>NIS</td>
+                                        <td>: <?php echo htmlspecialchars($user['nis_nip'] ?? '-'); ?></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Username</td>
+                                        <td>: <?php echo htmlspecialchars($user['username']); ?></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Kamar / Asrama</td>
+                                        <td>: <?php echo htmlspecialchars($user['kamar_asrama'] ?? '-'); ?></td>
+                                    </tr>
+                                    <tr>
+                                        <td>No. HP</td>
+                                        <td>: <?php echo htmlspecialchars($user['no_hp'] ?? '-'); ?></td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
