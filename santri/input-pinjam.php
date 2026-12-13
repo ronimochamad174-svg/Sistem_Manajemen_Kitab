@@ -1,15 +1,11 @@
 <?php
 session_start();
-// Cek session dan pastikan hanya 'santri' yang bisa mengakses
 if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'santri') {
     header("Location: ../login.php");
     exit();
 }
 
 require '../config.php';
-
-// Tangkap id_kitab jika santri klik tombol "Pinjam" dari katalog dashboard
-$id_kitab_pilih = isset($_GET['id_kitab']) ? $_GET['id_kitab'] : '';
 
 // Ambil kitab yang stoknya masih tersedia
 $hasil_kitab = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia > 0 ORDER BY judul_kitab ASC");
@@ -23,13 +19,7 @@ $hasil_kitab = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia >
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-light">
-    <nav class="navbar navbar-dark bg-success mb-4">
-        <div class="container">
-            <a class="navbar-brand" href="dashboard.php">&larr; Kembali ke Dashboard</a>
-        </div>
-    </nav>
-
-    <div class="container mb-5">
+    <div class="container mt-5">
         <div class="row justify-content-center">
             <div class="col-md-7">
                 <?php
@@ -47,17 +37,14 @@ $hasil_kitab = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia >
                     </div>
                     <div class="card-body">
                         <form action="../proses-input.php" method="POST">
-                            <!-- Input tersembunyi agar proses-input.php tahu ini pengajuan santri -->
-                            <input type="hidden" name="tipe" value="pinjam">
-
                             <div class="mb-3">
                                 <label class="form-label">Pilih Kitab</label>
                                 <select class="form-select" name="id_kitab" required>
                                     <option value="">-- Pilih Kitab yang Tersedia --</option>
                                     <?php while ($kitab = mysqli_fetch_assoc($hasil_kitab)) : ?>
-                                        <option value="<?php echo $kitab['id_kitab']; ?>" <?php if ($id_kitab_pilih == $kitab['id_kitab']) echo 'selected'; ?>>
-                                            [<?php echo htmlspecialchars($kitab['kode_kitab']); ?>]
-                                            <?php echo htmlspecialchars($kitab['judul_kitab']); ?>
+                                        <option value="<?php echo $kitab['id_kitab']; ?>">
+                                            [<?php echo htmlspecialchars($kitab['kode_kitab'] ?? ''); ?>]
+                                            <?php echo htmlspecialchars($kitab['judul_kitab'] ?? ''); ?>
                                             (Tersedia: <?php echo $kitab['stok_tersedia']; ?>)
                                         </option>
                                     <?php endwhile; ?>

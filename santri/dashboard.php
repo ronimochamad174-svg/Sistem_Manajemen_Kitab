@@ -8,7 +8,7 @@ if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'santri') {
 
 require '../config.php';
 
-$userId = $_SESSION['user_id'];
+$userId = (int) $_SESSION['user_id'];
 
 // Ambil riwayat peminjaman milik santri yang login
 $query = "SELECT transaksi_pinjam.*, kitab.judul_kitab, kitab.kode_kitab, kitab.lokasi_rak
@@ -23,12 +23,6 @@ $hasil_kitab = mysqli_query($koneksi, "SELECT kitab.*, kategori_kitab.nama_kateg
                                        FROM kitab
                                        JOIN kategori_kitab ON kitab.id_kategori = kategori_kitab.id_kategori
                                        ORDER BY kitab.judul_kitab ASC");
-
-// Cek apakah santri sudah memiliki foto profil
-$file_foto   = "foto-profil-" . $userId . ".jpeg";
-$foto_profil = file_exists($file_foto)
-    ? $file_foto . "?v=" . filemtime($file_foto)
-    : "https://ui-avatars.com/api/?name=" . urlencode($_SESSION['nama_lengkap']) . "&background=198754&color=fff";
 ?>
 <!doctype html>
 <html lang="id">
@@ -42,25 +36,10 @@ $foto_profil = file_exists($file_foto)
     <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold" href="dashboard.php">SiPinjam Kitab | Santri</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSantri">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSantri">
-                <ul class="navbar-nav ms-auto align-items-center">
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle d-flex align-items-center text-white" href="#" role="button" data-bs-toggle="dropdown">
-                            <img src="<?php echo $foto_profil; ?>" alt="Foto Profil" class="rounded-circle me-2 border border-light" width="32" height="32" style="object-fit: cover;">
-                            <?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?>
-                        </a>
-                        <ul class="dropdown-menu dropdown-menu-end">
-                            <li><a class="dropdown-item" href="profil.php">Profil &amp; Ganti Foto</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li>
-                                <a class="dropdown-item text-danger" href="../logout.php" onclick="return confirm('Apakah Anda yakin ingin keluar?');">
-                                    Logout
-                                </a>
-                            </li>
-                        </ul>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="../logout.php">Logout</a>
                     </li>
                 </ul>
             </div>
@@ -69,7 +48,6 @@ $foto_profil = file_exists($file_foto)
 
     <div class="container mt-4 mb-5">
         <?php
-        // Cek apakah ada pesan notifikasi sukses di session
         if (isset($_SESSION['pesan'])) {
             echo '<div class="alert alert-success alert-dismissible fade show" role="alert">';
             echo htmlspecialchars($_SESSION['pesan']);
@@ -77,23 +55,13 @@ $foto_profil = file_exists($file_foto)
             echo '</div>';
             unset($_SESSION['pesan']);
         }
-
-        // Cek apakah ada pesan notifikasi error di session
-        if (isset($_SESSION['pesan_error'])) {
-            echo '<div class="alert alert-danger alert-dismissible fade show" role="alert">';
-            echo htmlspecialchars($_SESSION['pesan_error']);
-            echo '<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>';
-            echo '</div>';
-            unset($_SESSION['pesan_error']);
-        }
         ?>
 
-        <h3>Selamat Datang, <?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?>!</h3>
+        <h3>Selamat Datang, <?php echo htmlspecialchars($_SESSION['nama_lengkap'] ?? ''); ?>!</h3>
         <p class="text-muted">Ajukan peminjaman kitab pesantren dan pantau status pengembalian Anda di sini.</p>
 
         <a href="input-pinjam.php" class="btn btn-success mb-3">+ Ajukan Peminjaman Kitab</a>
         <a href="laporan.php" class="btn btn-info mb-3 text-white">Lihat Grafik Laporan</a>
-        <a href="profil.php" class="btn btn-outline-secondary mb-3">Profil Saya</a>
 
         <!-- Tabel Riwayat Peminjaman Santri -->
         <div class="card shadow-sm mb-4">
@@ -120,8 +88,8 @@ $foto_profil = file_exists($file_foto)
                                 <tr>
                                     <td>#<?php echo $trx['kode_transaksi']; ?></td>
                                     <td>
-                                        <strong><?php echo htmlspecialchars($trx['judul_kitab']); ?></strong><br>
-                                        <small class="text-muted"><?php echo htmlspecialchars($trx['kode_kitab']); ?> | <?php echo htmlspecialchars($trx['lokasi_rak'] ?? '-'); ?></small>
+                                        <strong><?php echo htmlspecialchars($trx['judul_kitab'] ?? ''); ?></strong><br>
+                                        <small class="text-muted"><?php echo htmlspecialchars($trx['kode_kitab'] ?? ''); ?> | <?php echo htmlspecialchars($trx['lokasi_rak'] ?? '-'); ?></small>
                                     </td>
                                     <td><?php echo $trx['jumlah_pinjam']; ?></td>
                                     <td><?php echo date('d M Y', strtotime($trx['tanggal_pinjam'])); ?></td>
@@ -149,18 +117,8 @@ $foto_profil = file_exists($file_foto)
                                     <td>
                                         <?php if ($trx['status'] == 'menunggu') : ?>
                                             <a href="edit-pinjam.php?id=<?php echo $trx['id_transaksi']; ?>" class="btn btn-warning btn-sm">Edit</a>
-                                            <a href="../proses-hapus.php?tipe=pinjam&id=<?php echo $trx['id_transaksi']; ?>" class="btn btn-danger btn-sm"
+                                            <a href="../hapus-pinjam.php?id=<?php echo $trx['id_transaksi']; ?>" class="btn btn-danger btn-sm"
                                                onclick="return confirm('Apakah Anda yakin ingin membatalkan pengajuan peminjaman ini?');">Hapus</a>
-                                        <?php elseif ($trx['status'] == 'dipinjam' || $trx['status'] == 'terlambat') : ?>
-                                            <?php if (strpos($trx['keterangan'] ?? '', '[Ajukan Pengembalian]') !== false) : ?>
-                                                <span class="badge bg-info text-dark">Menunggu Konfirmasi Kembali</span>
-                                            <?php else : ?>
-                                                <form action="../proses-edit.php" method="POST" class="d-inline" onsubmit="return confirm('Ajukan pengembalian kitab ini ke pengurus?');">
-                                                    <input type="hidden" name="tipe" value="ajukan_kembali">
-                                                    <input type="hidden" name="id_transaksi" value="<?php echo $trx['id_transaksi']; ?>">
-                                                    <button type="submit" class="btn btn-success btn-sm">Ajukan Pengembalian</button>
-                                                </form>
-                                            <?php endif; ?>
                                         <?php else : ?>
                                             <span class="text-muted small">Terkunci</span>
                                         <?php endif; ?>
@@ -180,7 +138,7 @@ $foto_profil = file_exists($file_foto)
             </div>
             <div class="card-body">
                 <div class="table-responsive">
-                    <table class="table table-hover align-middle">
+                    <table class="table table-hover">
                         <thead>
                             <tr>
                                 <th>Kode</th>
@@ -189,28 +147,20 @@ $foto_profil = file_exists($file_foto)
                                 <th>Pengarang</th>
                                 <th>Lokasi Rak</th>
                                 <th>Stok Tersedia</th>
-                                <th>Aksi</th>
                             </tr>
                         </thead>
                         <tbody>
                             <?php while ($k = mysqli_fetch_assoc($hasil_kitab)) : ?>
                                 <tr>
-                                    <td><code><?php echo htmlspecialchars($k['kode_kitab']); ?></code></td>
-                                    <td><?php echo htmlspecialchars($k['judul_kitab']); ?></td>
-                                    <td><?php echo htmlspecialchars($k['nama_kategori']); ?></td>
+                                    <td><code><?php echo htmlspecialchars($k['kode_kitab'] ?? ''); ?></code></td>
+                                    <td><?php echo htmlspecialchars($k['judul_kitab'] ?? ''); ?></td>
+                                    <td><?php echo htmlspecialchars($k['nama_kategori'] ?? ''); ?></td>
                                     <td><?php echo htmlspecialchars($k['pengarang'] ?? '-'); ?></td>
                                     <td><?php echo htmlspecialchars($k['lokasi_rak'] ?? '-'); ?></td>
                                     <td>
                                         <span class="badge <?php echo ($k['stok_tersedia'] > 0) ? 'bg-success' : 'bg-danger'; ?>">
                                             <?php echo $k['stok_tersedia']; ?>
                                         </span>
-                                    </td>
-                                    <td>
-                                        <?php if ($k['stok_tersedia'] > 0) : ?>
-                                            <a href="input-pinjam.php?id_kitab=<?php echo $k['id_kitab']; ?>" class="btn btn-success btn-sm">Pinjam</a>
-                                        <?php else : ?>
-                                            <button class="btn btn-secondary btn-sm" disabled>Habis</button>
-                                        <?php endif; ?>
                                     </td>
                                 </tr>
                             <?php endwhile; ?>

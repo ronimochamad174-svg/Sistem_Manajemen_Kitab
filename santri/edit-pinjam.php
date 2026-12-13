@@ -1,6 +1,5 @@
 <?php
 session_start();
-// Cek session dan pastikan hanya 'santri' yang bisa mengakses
 if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'santri') {
     header("Location: ../login.php");
     exit();
@@ -13,22 +12,19 @@ if (!isset($_GET['id'])) {
     exit();
 }
 
-$id_user      = $_SESSION['user_id'];
-$id_transaksi = $_GET['id'];
+$id_user      = (int) $_SESSION['user_id'];
+$id_transaksi = (int) $_GET['id'];
 
-// Ambil data transaksi lama milik santri yang masih berstatus 'menunggu'
-$query  = "SELECT * FROM transaksi_pinjam WHERE id_transaksi = $id_transaksi AND id_user = $id_user AND status = 'menunggu'";
+$query = "SELECT * FROM transaksi_pinjam WHERE id_transaksi = $id_transaksi AND id_user = $id_user AND status = 'menunggu'";
 $result = mysqli_query($koneksi, $query);
-$trx    = mysqli_fetch_assoc($result);
+$trx = mysqli_fetch_assoc($result);
 
 if (!$trx) {
     header("Location: dashboard.php");
     exit();
 }
 
-// Ambil kitab yang tersedia termasuk kitab yang sedang dipilih saat ini
-$id_kitab_lama = $trx['id_kitab'];
-$hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia > 0 OR id_kitab = $id_kitab_lama ORDER BY judul_kitab ASC");
+$hasil_kitab = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia > 0 ORDER BY judul_kitab ASC");
 ?>
 <!doctype html>
 <html lang="id">
@@ -39,13 +35,7 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-light">
-    <nav class="navbar navbar-dark bg-success mb-4">
-        <div class="container">
-            <a class="navbar-brand" href="dashboard.php">&larr; Kembali ke Dashboard</a>
-        </div>
-    </nav>
-
-    <div class="container mb-5">
+    <div class="container mt-5">
         <div class="row justify-content-center">
             <div class="col-md-7">
                 <?php
@@ -63,8 +53,6 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
                     </div>
                     <div class="card-body">
                         <form action="../proses-edit.php" method="POST">
-                            <!-- Input tersembunyi tipe proses dan ID transaksi -->
-                            <input type="hidden" name="tipe" value="pinjam">
                             <input type="hidden" name="id_transaksi" value="<?php echo $trx['id_transaksi']; ?>">
 
                             <div class="mb-3">
@@ -72,8 +60,8 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
                                 <select class="form-select" name="id_kitab" required>
                                     <?php while ($kitab = mysqli_fetch_assoc($hasil_kitab)) : ?>
                                         <option value="<?php echo $kitab['id_kitab']; ?>" <?php if ($trx['id_kitab'] == $kitab['id_kitab']) echo 'selected'; ?>>
-                                            [<?php echo htmlspecialchars($kitab['kode_kitab']); ?>]
-                                            <?php echo htmlspecialchars($kitab['judul_kitab']); ?>
+                                            [<?php echo htmlspecialchars($kitab['kode_kitab'] ?? ''); ?>]
+                                            <?php echo htmlspecialchars($kitab['judul_kitab'] ?? ''); ?>
                                             (Tersedia: <?php echo $kitab['stok_tersedia']; ?>)
                                         </option>
                                     <?php endwhile; ?>
@@ -88,11 +76,11 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
                             <div class="row">
                                 <div class="col-md-6 mb-3">
                                     <label class="form-label">Tanggal Pinjam</label>
-                                    <input type="date" class="form-control" name="tanggal_pinjam" required value="<?php echo htmlspecialchars($trx['tanggal_pinjam']); ?>">
+                                    <input type="date" class="form-control" name="tanggal_pinjam" required value="<?php echo htmlspecialchars($trx['tanggal_pinjam'] ?? ''); ?>">
                                 </div>
                                 <div class="col-md-6 mb-3">
                                     <label class="form-label">Tanggal Jatuh Tempo</label>
-                                    <input type="date" class="form-control" name="tanggal_jatuh_tempo" required value="<?php echo htmlspecialchars($trx['tanggal_jatuh_tempo']); ?>">
+                                    <input type="date" class="form-control" name="tanggal_jatuh_tempo" required value="<?php echo htmlspecialchars($trx['tanggal_jatuh_tempo'] ?? ''); ?>">
                                 </div>
                             </div>
 
