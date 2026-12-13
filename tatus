@@ -1,0 +1,60 @@
+[33m46be068[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Menambahkan fitur laporan
+[33mc15e6a4[m Menambahkan fitur input pinjam
+[33m2a8998e[m Menambahkan fitur edit pinjam
+[33m1320301[m tambahkan index.php,login.php,logout.php
+[33m314fade[m tambahkan
+[33mc7dcca5[m Menambahkan proses edit, hapus, input, dan login
+[33mb8fad10[m update
+[33mf44ca13[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mbackup-sebelum-pindah-commit[m[33m, [m[1;32mbackup-origin-20261211[m[33m, [m[1;32mbackup-author-change-20261211[m[33m)[m Menambahkan fitur laporan
+[33m4ad7d3e[m Menambahkan fitur input pinjam
+[33m26b30da[m Menambahkan fitur edit pinjam
+[33m7667473[m tambahkan index.php,login.php,logout.php
+[33me0b4ac9[m tambah proses-hapus.php
+[33mbd2b76e[m tambah  proses-edit.php
+[33m100cc85[m Menambahkan proses edit, hapus, input, dan login
+[33m000ffce[m update
+[33m2521225[m tambahkan
+[33md4b1549[m Delete Sistem_Manajemen_Kitab directory
+[33m251ca5a[m Merge branch 'main' of https://github.com/ronimochamad174-svg/Sistem_Manajemen_Kitab
+[33m031a775[m tambah config.php
+[33mca536e8[m first commit
+[33m7e41881[m Create sipinjam
+[33m5c3c02c[m Delete Sipinjam
+[33m5cb63a0[m Delete Prototype Web Admin.pdf
+[33m43d9d37[m Create Sipinjam
+[33md244ae5[m Delete Use_Case.drawio.svg
+[33m8b3aca2[m Add files via upload
+[33mdab0e79[m Add files via upload
+[33m9b21b55[m Delete PROTOTYPE WEB ADMIN.pdf
+[33m07bba5b[m Rename Desain Figma Admin.pdf to PROTOTYPE WEB ADMIN.pdf
+[33mf50f5ef[m Add files via upload
+[33mae0e054[m Delete Diagram Tanpa Judul
+[33m3e50364[m Add files via upload
+[33m00bd012[m Add files via upload
+[33m8bb08aa[m Add files via upload
+[33ma4f93cb[m Delete FLOWCHART.drawio.xml
+[33m81c67ee[m Add files via upload
+[33mc535cec[m Delete FLOWCHART.drawio.svg
+[33m953bd19[m Delete ERD_Diagram_Sistem_Manajemen_Kitab.drawio.png
+[33mdd25c26[m Delete ERD Diagram Sistem_Manjemen_Kitab.drawio
+[33m0ac8e42[m Delete Untitled.pdf
+[33m47e8362[m Delete FLOWCHART.png
+[33mec98b14[m Add files via upload
+[33me4c34ef[m Delete FLOWCHART.drawio.html
+[33m521c31f[m Add files via upload
+[33m7d6cf5f[m Add files via upload
+[33m371ad7a[m Add files via upload
+[33m1ba604a[m Add files via upload
+[33m53a66df[m Delete users.sql
+[33ma4be7dd[m Delete ERD_manajemen_drawio.png
+[33mca10b6c[m Add files via upload
+[33md09479b[m Add files via upload
+[33m88baad6[m Add files via upload
+[33m9e89f04[m Add files via upload
+[33md035a3c[m Add files via upload
+[33m24e8c8b[m Fix README formatting and enhance project description
+[33m542148b[m Add files via upload
+[33m2dead84[m Fix formatting in README for frontend technologies
+[33m29791ab[m Enhance README with project details and features
+[33m4f1d5ac[m Enhance README with project details and features
+[33m50824a3[m Initial commit
