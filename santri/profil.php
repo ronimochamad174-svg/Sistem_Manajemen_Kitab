@@ -60,12 +60,14 @@ $foto_profil = file_exists($file_foto)
                     <div class="card-body">
                         <div class="row align-items-center">
                             <div class="col-md-5 text-center mb-3 mb-md-0">
-                                <img src="<?php echo $foto_profil; ?>" alt="Foto Profil" class="rounded-circle border mb-3" width="130" height="130" style="object-fit: cover;">
+                                <img id="previewFotoSantri" src="<?php echo $foto_profil; ?>" alt="Foto Profil" class="rounded-circle border mb-3" width="130" height="130" style="object-fit: cover;">
 
-                                <form action="proses-foto.php" method="POST" enctype="multipart/form-data">
+                                <form id="formFotoSantri" action="proses-foto.php" method="POST">
+                                    <input type="hidden" name="foto_base64" id="inputFotoBase64">
+                                    <input type="hidden" name="foto_nama" id="inputFotoNama">
                                     <div class="mb-2 text-start">
                                         <label class="form-label small fw-bold">Ganti Foto Profil</label>
-                                        <input type="file" class="form-control form-control-sm" name="foto_profil" accept=".jpg,.jpeg,.png" required>
+                                        <input type="file" class="form-control form-control-sm" id="inputFotoSantri" accept=".jpg,.jpeg,.png" required>
                                     </div>
                                     <button type="submit" class="btn btn-success btn-sm w-100">Simpan Foto</button>
                                 </form>
@@ -104,5 +106,58 @@ $foto_profil = file_exists($file_foto)
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function () {
+            const formFoto = document.getElementById('formFotoSantri');
+            const inputFoto = document.getElementById('inputFotoSantri');
+            const previewFoto = document.getElementById('previewFotoSantri');
+            const inputFotoBase64 = document.getElementById('inputFotoBase64');
+            const inputFotoNama = document.getElementById('inputFotoNama');
+
+            function bacaFileFoto(file, callback) {
+                const reader = new FileReader();
+                reader.onload = function (ev) {
+                    inputFotoBase64.value = ev.target.result;
+                    inputFotoNama.value = file.name;
+                    if (callback) callback();
+                };
+                reader.readAsDataURL(file);
+            }
+
+            if (inputFoto && previewFoto) {
+                inputFoto.addEventListener('change', function (e) {
+                    const file = e.target.files[0];
+                    if (file) {
+                        previewFoto.src = URL.createObjectURL(file);
+                        inputFotoBase64.value = '';
+                        inputFotoNama.value = '';
+                        bacaFileFoto(file);
+                    }
+                });
+            }
+
+            if (formFoto && inputFoto) {
+                formFoto.addEventListener('submit', function (e) {
+                    const file = inputFoto.files[0];
+                    if (!file) {
+                        e.preventDefault();
+                        alert('Silakan pilih file foto terlebih dahulu.');
+                        return;
+                    }
+                    if (file.size > 2 * 1024 * 1024) {
+                        e.preventDefault();
+                        alert('Ukuran foto terlalu besar! Maksimal 2 MB.');
+                        return;
+                    }
+                    if (!inputFotoBase64.value || inputFotoNama.value !== file.name) {
+                        e.preventDefault();
+                        bacaFileFoto(file, function () {
+                            formFoto.submit();
+                        });
+                    }
+                });
+            }
+        })();
+    </script>
 </body>
 </html>

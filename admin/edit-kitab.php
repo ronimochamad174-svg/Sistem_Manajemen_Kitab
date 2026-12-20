@@ -118,13 +118,6 @@ $src_foto = file_exists('foto-profil.jpeg')
                     </a>
 
                     <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2 py-2" style="min-width: 210px;">
-                        <li><h6 class="dropdown-header fw-bold text-secondary">Pengaturan</h6></li>
-                        <li>
-                            <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="#" data-bs-toggle="modal" data-bs-target="#modalGantiFoto">
-                                <i class="bi bi-cloud-arrow-up fs-6"></i> Update
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider my-1"></li>
                         <li><h6 class="dropdown-header fw-bold text-secondary">Account</h6></li>
                         <li>
                             <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="#" data-bs-toggle="modal" data-bs-target="#modalGantiFoto">
@@ -249,51 +242,7 @@ $src_foto = file_exists('foto-profil.jpeg')
     </div>
 </div>
 
-<!-- Modal Ganti Foto Profil -->
-<div class="modal fade" id="modalGantiFoto" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-sm">
-        <div class="modal-content border-0 shadow">
-            <div class="modal-header">
-                <h6 class="modal-title fw-bold">Ganti Foto Profil</h6>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <form action="proses-foto.php" method="POST" enctype="multipart/form-data">
-                <input type="hidden" name="halaman_asal" value="<?php echo htmlspecialchars(basename($_SERVER['PHP_SELF'])); ?>">
-                <div class="modal-body text-center">
-                    <img id="previewFotoProfil"
-                         src="<?php echo $src_foto; ?>"
-                         alt="Preview Foto"
-                         class="rounded-circle mb-3 border"
-                         style="width: 110px; height: 110px; object-fit: cover;">
-
-                    <div class="text-start">
-                        <label for="inputFotoProfil" class="form-label small fw-semibold">Pilih Foto Baru</label>
-                        <input type="file" class="form-control form-control-sm" id="inputFotoProfil" name="foto_profil" accept=".jpg,.jpeg,.png,.webp" required>
-                        <div class="form-text" style="font-size: 0.72rem;">Format JPG/PNG/WEBP, maksimal 5 MB.</div>
-                    </div>
-                </div>
-                <div class="modal-footer border-0 pt-0">
-                    <button type="button" class="btn btn-light btn-sm" data-bs-dismiss="modal">Batal</button>
-                    <button type="submit" class="btn btn-success btn-sm">Simpan Foto</button>
-                </div>
-            </form>
-        </div>
-    </div>
-</div>
-
-<script>
-    const inputFoto = document.getElementById('inputFotoProfil');
-    const previewFoto = document.getElementById('previewFotoProfil');
-    if (inputFoto && previewFoto) {
-        inputFoto.addEventListener('change', function (e) {
-            const file = e.target.files[0];
-            if (file) {
-                previewFoto.src = URL.createObjectURL(file);
-            }
-        });
-    }
-</script>
-
+<?php include __DIR__ . '/modal-foto.php'; ?>
 <!-- Bootstrap 5 JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

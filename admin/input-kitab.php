@@ -12,6 +12,16 @@ require '../config.php';
 // 3. Ambil daftar kategori kitab untuk pilihan dropdown
 $query_kategori = "SELECT * FROM kategori_kitab ORDER BY nama_kategori ASC";
 $hasil_kategori = mysqli_query($koneksi, $query_kategori);
+// 4. Buat kode kitab otomatis berikutnya
+$query_kode = mysqli_query($koneksi, "SELECT kode_kitab FROM kitab ORDER BY kode_kitab DESC LIMIT 1");
+$data_kode = mysqli_fetch_assoc($query_kode);
+if ($data_kode) {
+    $angka = (int) substr($data_kode['kode_kitab'], 4);
+    $angka++;
+} else {
+    $angka = 1;
+}
+$kode_otomatis = 'KTB-' . sprintf('%03d', $angka);
 ?>
 <!doctype html>
 <html lang="id">
@@ -118,13 +128,6 @@ $hasil_kategori = mysqli_query($koneksi, $query_kategori);
                     </a>
 
                     <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2 py-2" style="min-width: 210px;">
-                        <li><h6 class="dropdown-header fw-bold text-secondary">Pengaturan</h6></li>
-                        <li>
-                            <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="#" data-bs-toggle="modal" data-bs-target="#modalGantiFoto">
-                                <i class="bi bi-cloud-arrow-up fs-6"></i> Update
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider my-1"></li>
                         <li><h6 class="dropdown-header fw-bold text-secondary">Account</h6></li>
                         <li>
                             <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="#" data-bs-toggle="modal" data-bs-target="#modalGantiFoto">
@@ -152,6 +155,25 @@ $hasil_kategori = mysqli_query($koneksi, $query_kategori);
                 </div>
             </div>
 
+            <!-- Notifikasi Flash Message -->
+            <?php if (isset($_SESSION['pesan'])) : ?>
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <i class="bi bi-check-circle-fill me-2"></i>
+                    <?php echo htmlspecialchars($_SESSION['pesan']); ?>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+                <?php unset($_SESSION['pesan']); ?>
+            <?php endif; ?>
+
+            <?php if (isset($_SESSION['pesan_error'])) : ?>
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                    <?php echo htmlspecialchars($_SESSION['pesan_error']); ?>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+                <?php unset($_SESSION['pesan_error']); ?>
+            <?php endif; ?>
+
             <!-- Card Form Input Data Kitab Baru -->
             <div class="card border-0 shadow-sm rounded-3">
                 <div class="card-header bg-success text-white py-3">
@@ -165,8 +187,7 @@ $hasil_kategori = mysqli_query($koneksi, $query_kategori);
                         <div class="row g-3">
                             <div class="col-md-4">
                                 <label for="kode_kitab" class="form-label fw-semibold">Kode Kitab <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" id="kode_kitab" name="kode_kitab" placeholder="Contoh: KTB-001" required>
-                            </div>
+                                <input type="text" class="form-control bg-light" id="kode_kitab" name="kode_kitab" value="<?php echo $kode_otomatis; ?>" readonly required>                            </div>
 
                             <div class="col-md-8">
                                 <label for="judul_kitab" class="form-label fw-semibold">Judul Kitab <span class="text-danger">*</span></label>
@@ -225,50 +246,7 @@ $hasil_kategori = mysqli_query($koneksi, $query_kategori);
         </main>
     </div>
 </div>
-<!-- Modal Ganti Foto Profil -->
-<div class="modal fade" id="modalGantiFoto" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-sm">
-        <div class="modal-content border-0 shadow">
-            <div class="modal-header">
-                <h6 class="modal-title fw-bold">Ganti Foto Profil</h6>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <form action="proses-foto.php" method="POST" enctype="multipart/form-data">
-                <input type="hidden" name="halaman_asal" value="<?php echo htmlspecialchars(basename($_SERVER['PHP_SELF'])); ?>">
-                <div class="modal-body text-center">
-                    <img id="previewFotoProfil"
-                         src="<?php echo $src_foto; ?>"
-                         alt="Preview Foto"
-                         class="rounded-circle mb-3 border"
-                         style="width: 110px; height: 110px; object-fit: cover;">
-
-                    <div class="text-start">
-                        <label for="inputFotoProfil" class="form-label small fw-semibold">Pilih Foto Baru</label>
-                        <input type="file" class="form-control form-control-sm" id="inputFotoProfil" name="foto_profil" accept=".jpg,.jpeg,.png,.webp" required>
-                        <div class="form-text" style="font-size: 0.72rem;">Format JPG/PNG/WEBP, maksimal 2 MB.</div>
-                    </div>
-                </div>
-                <div class="modal-footer border-0 pt-0">
-                    <button type="button" class="btn btn-light btn-sm" data-bs-dismiss="modal">Batal</button>
-                    <button type="submit" class="btn btn-success btn-sm">Simpan Foto</button>
-                </div>
-            </form>
-        </div>
-    </div>
-</div>
-
-<script>
-    const inputFoto = document.getElementById('inputFotoProfil');
-    const previewFoto = document.getElementById('previewFotoProfil');
-    if (inputFoto && previewFoto) {
-        inputFoto.addEventListener('change', function (e) {
-            const file = e.target.files[0];
-            if (file) {
-                previewFoto.src = URL.createObjectURL(file);
-            }
-        });
-    }
-</script>
+<?php include __DIR__ . '/modal-foto.php'; ?>
 <!-- Bootstrap 5 JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
