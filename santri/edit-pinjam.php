@@ -37,17 +37,18 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Edit Pengajuan Peminjaman - SiPinjam Kitab</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/responsive.css" rel="stylesheet">
 </head>
 <body class="bg-light">
     <nav class="navbar navbar-dark bg-success mb-4">
         <div class="container">
-            <a class="navbar-brand" href="dashboard.php">&larr; Kembali ke Dashboard</a>
+            <a class="navbar-brand fs-6" href="dashboard.php">&larr; Kembali ke Dashboard</a>
         </div>
     </nav>
 
     <div class="container mb-5">
         <div class="row justify-content-center">
-            <div class="col-md-7">
+            <div class="col-12 col-md-9 col-lg-7">
                 <?php
                 if (isset($_SESSION['pesan_error'])) {
                     echo '<div class="alert alert-danger alert-dismissible fade show" role="alert">';
@@ -59,9 +60,9 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
                 ?>
                 <div class="card shadow-sm">
                     <div class="card-header bg-warning text-dark">
-                        <h4 class="mb-0">Edit Pengajuan Peminjaman Kitab</h4>
+                        <h4 class="mb-0 fs-5">Edit Pengajuan Peminjaman Kitab</h4>
                     </div>
-                    <div class="card-body">
+                    <div class="card-body card-body-responsive">
                         <form action="../proses-edit.php" method="POST">
                             <!-- Input tersembunyi tipe proses dan ID transaksi -->
                             <input type="hidden" name="tipe" value="pinjam">
@@ -101,7 +102,7 @@ $hasil_kitab   = mysqli_query($koneksi, "SELECT * FROM kitab WHERE stok_tersedia
                                 <textarea class="form-control" name="keterangan" rows="3"><?php echo htmlspecialchars($trx['keterangan'] ?? ''); ?></textarea>
                             </div>
 
-                            <div class="d-flex gap-2">
+                            <div class="d-flex flex-column flex-sm-row gap-2">
                                 <button type="submit" class="btn btn-warning">Simpan Perubahan</button>
                                 <a href="dashboard.php" class="btn btn-secondary">Kembali</a>
                             </div>

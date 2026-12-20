@@ -27,9 +27,11 @@ if (isset($_SESSION['user_id'])) {
         body {
             background: linear-gradient(135deg, #0f5132 0%, #198754 100%);
             min-height: 100vh;
+            min-height: 100dvh;
             display: flex;
             align-items: center;
             justify-content: center;
+            padding: 16px 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
         .login-card {
@@ -81,6 +83,17 @@ if (isset($_SESSION['user_id'])) {
         }
         .input-group .form-control {
             border-radius: 0 10px 10px 0;
+        }
+        @media (max-width: 479.98px) {
+            .login-header {
+                padding: 24px 20px 12px;
+            }
+            .login-body {
+                padding: 12px 20px 24px;
+            }
+            .form-control {
+                font-size: 16px;
+            }
         }
     </style>
 </head>

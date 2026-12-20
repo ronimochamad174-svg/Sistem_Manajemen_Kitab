@@ -66,35 +66,11 @@ $src_foto = file_exists('foto-profil.jpeg')
     <!-- Bootstrap 5 CSS & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/responsive.css" rel="stylesheet">
     <style>
         body {
             background-color: #f4f6f9;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        .sidebar {
-            min-height: 100vh;
-            background-color: #0f5132;
-            color: #ffffff;
-        }
-        .sidebar .nav-link {
-            color: rgba(255, 255, 255, 0.8);
-            border-radius: 8px;
-            margin-bottom: 4px;
-            padding: 10px 14px;
-        }
-        .sidebar .nav-link:hover,
-        .sidebar .nav-link.active {
-            background-color: #198754;
-            color: #ffffff;
-            font-weight: 600;
-        }
-        .stat-card {
-            border: none;
-            border-radius: 12px;
-            transition: transform 0.2s;
-        }
-        .stat-card:hover {
-            transform: translateY(-3px);
         }
     </style>
 </head>
@@ -103,90 +79,20 @@ $src_foto = file_exists('foto-profil.jpeg')
 <div class="container-fluid">
     <div class="row">
         <!-- Sidebar Navigasi -->
-        <nav class="col-md-3 col-lg-2 d-md-block sidebar p-3">
-            <div class="d-flex align-items-center mb-4 pb-3 border-bottom border-success">
-                <i class="bi bi-book-half fs-3 me-2 text-warning"></i>
-                <div>
-                    <h6 class="mb-0 fw-bold">SiPinjam Kitab</h6>
-                    <small class="text-white-50">Panel Admin</small>
-                </div>
-            </div>
-
-            <ul class="nav flex-column">
-                <li class="nav-item">
-                    <a class="nav-link" href="dashboard.php">
-                        <i class="bi bi-speedometer2 me-2"></i> Dashboard
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="data-kitab.php">
-                        <i class="bi bi-journal-bookmark me-2"></i> Data Kitab
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="validasi.php">
-                        <i class="bi bi-check2-square me-2"></i> Validasi Pinjam
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link active" href="pengembalian.php">
-                        <i class="bi bi-arrow-return-left me-2"></i> Pengembalian
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="laporan.php">
-                        <i class="bi bi-file-earmark-bar-graph me-2"></i> Laporan
-                    </a>
-                </li>
-                <li class="nav-item mt-4 pt-3 border-top border-success">
-                    <a class="nav-link text-warning" href="../logout.php" onclick="return confirm('Yakin ingin keluar dari sistem?');">
-                        <i class="bi bi-box-arrow-left me-2"></i> Logout
-                    </a>
-                </li>
-            </ul>
-        </nav>
+        <?php include __DIR__ . '/sidebar.php'; ?>
 
         <!-- Konten Utama -->
-        <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+        <main class="col-12 col-md-9 ms-md-auto col-lg-10 px-3 px-md-4 py-3 py-md-4">
             <!-- Bar Profil Pengguna -->
-            <div class="d-flex justify-content-end align-items-center bg-white px-3 py-2 mb-4 rounded-3 shadow-sm border-bottom no-print">
-                <div class="dropdown">
-                    <a href="#" class="d-flex align-items-center text-decoration-none text-dark" data-bs-toggle="dropdown" aria-expanded="false">
-                        <img src="<?php echo $src_foto; ?>" alt="Foto Profil" class="rounded-circle me-3 border" style="width: 42px; height: 42px; object-fit: cover;">
-                        <div class="text-start me-3 lh-sm">
-                            <div class="fw-bold text-dark" style="font-size: 0.95rem;">
-                                <?php echo htmlspecialchars($_SESSION['nama_lengkap'] ?? 'Administrator'); ?>
-                            </div>
-                            <small class="text-muted" style="font-size: 0.8rem;">
-                                <?php echo ($_SESSION['role'] == 'admin') ? 'Administrator' : 'Santri'; ?>
-                            </small>
-                        </div>
-                        <i class="bi bi-chevron-down text-muted small"></i>
-                    </a>
-
-                    <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2 py-2" style="min-width: 210px;">
-                        <li><h6 class="dropdown-header fw-bold text-secondary">Account</h6></li>
-                        <li>
-                            <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="#" data-bs-toggle="modal" data-bs-target="#modalGantiFoto">
-                                <i class="bi bi-person fs-6"></i> Profil
-                            </a>
-                        </li>
-                        <li>
-                            <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="../logout.php" onclick="return confirm('Yakin ingin keluar dari sistem?');">
-                                <i class="bi bi-box-arrow-left fs-6"></i> Logout
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+            <?php include __DIR__ . '/topbar.php'; ?>
 
             <!-- Header Halaman -->
-            <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pb-3 mb-4 border-bottom">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-2 pb-3 mb-4 border-bottom">
                 <div>
-                    <h3 class="fw-bold mb-0">Pengembalian Kitab</h3>
-                    <p class="text-muted mb-0">Konfirmasi pengembalian kitab yang sedang dipinjam oleh santri dan pantau keterlambatan.</p>
+                    <h3 class="fw-bold mb-0 page-header-title">Pengembalian Kitab</h3>
+                    <p class="text-muted mb-0 page-header-subtitle">Konfirmasi pengembalian kitab yang sedang dipinjam oleh santri dan pantau keterlambatan.</p>
                 </div>
-                <div class="mt-2 mt-md-0">
+                <div class="flex-shrink-0">
                     <span class="badge bg-white text-dark border px-3 py-2 shadow-sm fw-normal">
                         <i class="bi bi-calendar3 me-1 text-success"></i> <?php echo date('d M Y', strtotime($hari_ini)); ?>
                     </span>
@@ -263,21 +169,21 @@ $src_foto = file_exists('foto-profil.jpeg')
                     <h6 class="mb-0 fw-bold">
                         <i class="bi bi-list-check me-2 text-success"></i>Daftar Peminjaman Aktif (Belum Kembali)
                     </h6>
-                    <form action="" method="GET" class="d-flex gap-2">
-                        <input type="text" name="cari" class="form-control form-control-sm" style="width: 230px;" placeholder="Cari kode / santri / kitab..." value="<?php echo htmlspecialchars($cari); ?>">
-                        <button type="submit" class="btn btn-sm btn-success">
+                    <form action="" method="GET" class="d-flex gap-2 search-form-responsive">
+                        <input type="text" name="cari" class="form-control form-control-sm" placeholder="Cari kode / santri / kitab..." value="<?php echo htmlspecialchars($cari); ?>">
+                        <button type="submit" class="btn btn-sm btn-success flex-shrink-0">
                             <i class="bi bi-search"></i>
                         </button>
                         <?php if ($cari !== '') : ?>
-                            <a href="pengembalian.php" class="btn btn-sm btn-outline-secondary">Reset</a>
+                            <a href="pengembalian.php" class="btn btn-sm btn-outline-secondary flex-shrink-0">Reset</a>
                         <?php endif; ?>
                     </form>
                 </div>
-                <div class="card-body">
+                <div class="card-body card-body-responsive">
                     <div class="table-responsive">
-                        <table class="table table-hover align-middle">
+                        <table class="table table-hover align-middle table-mobile-compact mb-0">
                             <thead class="table-light">
-                                <tr>
+                                <tr class="text-nowrap">
                                     <th>Kode</th>
                                     <th>Nama Santri</th>
                                     <th>Kitab Dipinjam</th>
@@ -297,19 +203,19 @@ $src_foto = file_exists('foto-profil.jpeg')
                                         $selisih_hari = (int) floor(($sekarang - $jatuh_tempo) / (60 * 60 * 24));
                                         ?>
                                         <tr>
-                                            <td><span class="fw-semibold">#<?php echo $row['kode_transaksi']; ?></span></td>
-                                            <td>
+                                            <td class="text-nowrap"><span class="fw-semibold">#<?php echo $row['kode_transaksi']; ?></span></td>
+                                            <td class="text-nowrap">
                                                 <div class="fw-semibold"><?php echo htmlspecialchars($row['nama_lengkap'] ?? ''); ?></div>
                                                 <small class="text-muted"><?php echo htmlspecialchars($row['kamar_asrama'] ?: '-'); ?></small>
                                             </td>
-                                            <td>
+                                            <td style="min-width: 160px;">
                                                 <div><?php echo htmlspecialchars($row['judul_kitab'] ?? ''); ?></div>
                                                 <small class="text-muted"><?php echo htmlspecialchars($row['kode_kitab'] ?? ''); ?></small>
                                             </td>
-                                            <td><?php echo (int) $row['jumlah_pinjam']; ?></td>
-                                            <td><?php echo date('d M Y', strtotime($row['tanggal_pinjam'])); ?></td>
-                                            <td><?php echo date('d M Y', $jatuh_tempo); ?></td>
-                                            <td>
+                                            <td class="text-center text-nowrap"><?php echo (int) $row['jumlah_pinjam']; ?></td>
+                                            <td class="text-nowrap"><?php echo date('d M Y', strtotime($row['tanggal_pinjam'])); ?></td>
+                                            <td class="text-nowrap"><?php echo date('d M Y', $jatuh_tempo); ?></td>
+                                            <td class="text-nowrap">
                                                 <?php if ($selisih_hari > 0 || $row['status'] == 'terlambat') : ?>
                                                     <span class="badge bg-danger">
                                                         Terlambat <?php echo max(1, $selisih_hari); ?> hari
@@ -320,7 +226,7 @@ $src_foto = file_exists('foto-profil.jpeg')
                                                     <span class="badge bg-success">Sisa <?php echo abs($selisih_hari); ?> hari</span>
                                                 <?php endif; ?>
                                             </td>
-                                            <td class="text-nowrap">
+                                            <td class="table-actions-nowrap">
                                                 <!-- Form tombol cepat untuk menerima pengembalian -->
                                                 <form action="proses-review.php" method="POST" class="d-inline" onsubmit="return confirm('Konfirmasi kitab sudah dikembalikan dengan baik?');">
                                                     <input type="hidden" name="id_transaksi" value="<?php echo $row['id_transaksi']; ?>">
@@ -353,17 +259,17 @@ $src_foto = file_exists('foto-profil.jpeg')
 
             <!-- Tabel Riwayat Pengembalian Terbaru -->
             <div class="card border-0 shadow-sm rounded-3">
-                <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                <div class="card-header bg-white py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
                     <h6 class="mb-0 fw-bold">
                         <i class="bi bi-clock-history me-2 text-primary"></i>Riwayat Pengembalian Terbaru
                     </h6>
                     <a href="laporan.php" class="btn btn-sm btn-outline-success">Lihat Laporan Lengkap</a>
                 </div>
-                <div class="card-body">
+                <div class="card-body card-body-responsive">
                     <div class="table-responsive">
-                        <table class="table table-hover align-middle mb-0">
+                        <table class="table table-hover align-middle table-mobile-compact mb-0">
                             <thead class="table-light">
-                                <tr>
+                                <tr class="text-nowrap">
                                     <th>Kode</th>
                                     <th>Nama Santri</th>
                                     <th>Judul Kitab</th>
@@ -377,16 +283,16 @@ $src_foto = file_exists('foto-profil.jpeg')
                                 <?php if ($hasil_riwayat && mysqli_num_rows($hasil_riwayat) > 0) : ?>
                                     <?php while ($riw = mysqli_fetch_assoc($hasil_riwayat)) : ?>
                                         <tr>
-                                            <td><span class="fw-semibold">#<?php echo $riw['kode_transaksi']; ?></span></td>
-                                            <td><?php echo htmlspecialchars($riw['nama_lengkap'] ?? ''); ?></td>
-                                            <td>
+                                            <td class="text-nowrap"><span class="fw-semibold">#<?php echo $riw['kode_transaksi']; ?></span></td>
+                                            <td class="text-nowrap"><?php echo htmlspecialchars($riw['nama_lengkap'] ?? ''); ?></td>
+                                            <td style="min-width: 160px;">
                                                 <?php echo htmlspecialchars($riw['judul_kitab'] ?? ''); ?>
                                                 <small class="text-muted d-block"><?php echo htmlspecialchars($riw['kode_kitab'] ?? ''); ?></small>
                                             </td>
-                                            <td><?php echo (int) $riw['jumlah_pinjam']; ?></td>
-                                            <td><?php echo date('d M Y', strtotime($riw['tanggal_pinjam'])); ?></td>
-                                            <td><?php echo !empty($riw['tanggal_kembali']) ? date('d M Y', strtotime($riw['tanggal_kembali'])) : '-'; ?></td>
-                                            <td><span class="badge bg-success">Dikembalikan</span></td>
+                                            <td class="text-center text-nowrap"><?php echo (int) $riw['jumlah_pinjam']; ?></td>
+                                            <td class="text-nowrap"><?php echo date('d M Y', strtotime($riw['tanggal_pinjam'])); ?></td>
+                                            <td class="text-nowrap"><?php echo !empty($riw['tanggal_kembali']) ? date('d M Y', strtotime($riw['tanggal_kembali'])) : '-'; ?></td>
+                                            <td class="text-nowrap"><span class="badge bg-success">Dikembalikan</span></td>
                                         </tr>
                                     <?php endwhile; ?>
                                 <?php else : ?>

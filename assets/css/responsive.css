@@ -1,0 +1,207 @@
+/* Shared Responsive Styles - SiPinjam Kitab */
+
+body {
+    overflow-x: clip;
+}
+
+/* Smooth touch horizontal scrolling for tables */
+.table-responsive {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Admin Sidebar & Layout */
+.sidebar {
+    background-color: #0f5132;
+    color: #ffffff;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    border-radius: 8px;
+    margin-bottom: 4px;
+    padding: 10px 14px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #198754;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Desktop sidebar stays full-height and sticky (override Bootstrap 5.3 offcanvas-md reset) */
+@media (min-width: 768px) {
+    aside.admin-sidebar.offcanvas-md {
+        position: sticky !important;
+        top: 0;
+        height: 100vh !important;
+        overflow-y: auto;
+        z-index: 1020 !important;
+        background-color: #0f5132 !important;
+        color: #ffffff !important;
+        width: 25% !important;
+        flex: 0 0 auto !important;
+        display: flex !important;
+        flex-direction: column;
+    }
+
+    aside.admin-sidebar.offcanvas-md .offcanvas-body {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 1rem !important;
+    }
+}
+
+@media (min-width: 992px) {
+    aside.admin-sidebar.offcanvas-md {
+        width: 16.66666667% !important;
+    }
+}
+
+/* Mobile offcanvas drawer sizing */
+@media (max-width: 767.98px) {
+    aside.admin-sidebar.offcanvas-md {
+        width: 270px;
+        max-width: 82vw;
+        background-color: #0f5132 !important;
+        color: #ffffff;
+    }
+
+    /* Prevent iOS Safari auto-zoom on form field focus */
+    input.form-control:not([type="file"]):not([type="checkbox"]):not([type="radio"]),
+    select.form-select,
+    textarea.form-control {
+        font-size: 16px;
+    }
+
+    /* Slightly tighter heading sizes on small phones */
+    .page-header-title {
+        font-size: 1.35rem;
+    }
+
+    .page-header-subtitle {
+        font-size: 0.875rem;
+    }
+
+    /* Compact table spacing for horizontal scrolling on mobile */
+    .table-mobile-compact th,
+    .table-mobile-compact td {
+        padding: 0.55rem 0.65rem;
+        font-size: 0.875rem;
+    }
+
+    /* Make chart containers comfortable on mobile */
+    .chart-wrapper {
+        height: 230px !important;
+    }
+
+    .chart-wrapper-santri {
+        height: 250px !important;
+    }
+
+    /* Better spacing on card body for phones */
+    .card-body-responsive {
+        padding: 1rem !important;
+    }
+
+    /* Keep mobile action buttons clean and easy to tap */
+    .table-actions-nowrap {
+        white-space: nowrap;
+    }
+
+    /* Ensure search box fills available width nicely on mobile */
+    .search-form-responsive {
+        width: 100%;
+    }
+
+    .search-form-responsive input[name="cari"] {
+        width: 100% !important;
+        min-width: 0;
+        flex: 1 1 auto;
+    }
+
+    /* Mobile topbar avatar tighter spacing */
+    .topbar-avatar {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+    /* Prevent long words from breaking layouts */
+    .break-word-mobile {
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+}
+
+/* Desktop chart container defaults */
+.chart-wrapper {
+    position: relative;
+    height: 280px;
+    width: 100%;
+}
+
+.chart-wrapper-santri {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+/* Responsive width helper (not built into Bootstrap 5) */
+@media (min-width: 576px) {
+    .w-sm-auto {
+        width: auto !important;
+    }
+
+    .search-form-responsive {
+        width: auto;
+    }
+
+    .search-form-responsive input[name="cari"] {
+        width: 230px;
+    }
+}
+
+/* Stat card subtle hover */
+.stat-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Active month row highlight in laporan */
+.row-bulan-aktif {
+    background-color: #e8f5ee !important;
+    font-weight: 600;
+}
+
+/* Mobile-friendly print rules */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background-color: #ffffff !important;
+    }
+    main {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #dee2e6 !important;
+        break-inside: avoid;
+    }
+    .table-responsive {
+        overflow: visible !important;
+    }
+}

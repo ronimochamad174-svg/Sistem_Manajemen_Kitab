@@ -44,35 +44,11 @@ $hasil_transaksi = mysqli_query($koneksi, $query_transaksi);
     <!-- Bootstrap 5 CSS & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/responsive.css" rel="stylesheet">
     <style>
         body {
             background-color: #f4f6f9;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        .sidebar {
-            min-height: 100vh;
-            background-color: #0f5132;
-            color: #ffffff;
-        }
-        .sidebar .nav-link {
-            color: rgba(255, 255, 255, 0.8);
-            border-radius: 8px;
-            margin-bottom: 4px;
-            padding: 10px 14px;
-        }
-        .sidebar .nav-link:hover,
-        .sidebar .nav-link.active {
-            background-color: #198754;
-            color: #ffffff;
-            font-weight: 600;
-        }
-        .stat-card {
-            border: none;
-            border-radius: 12px;
-            transition: transform 0.2s;
-        }
-        .stat-card:hover {
-            transform: translateY(-3px);
         }
     </style>
 </head>
@@ -81,89 +57,14 @@ $hasil_transaksi = mysqli_query($koneksi, $query_transaksi);
 <div class="container-fluid">
     <div class="row">
         <!-- Sidebar Navigasi -->
-        <nav class="col-md-3 col-lg-2 d-md-block sidebar p-3">
-            <div class="d-flex align-items-center mb-4 pb-3 border-bottom border-success">
-                <i class="bi bi-book-half fs-3 me-2 text-warning"></i>
-                <div>
-                    <h6 class="mb-0 fw-bold">SiPinjam Kitab</h6>
-                    <small class="text-white-50">Panel Admin</small>
-                </div>
-            </div>
-
-            <ul class="nav flex-column">
-                <li class="nav-item">
-                    <a class="nav-link active" href="dashboard.php">
-                        <i class="bi bi-speedometer2 me-2"></i> Dashboard
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="data-kitab.php">
-                        <i class="bi bi-journal-bookmark me-2"></i> Data Kitab
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="validasi.php">
-                        <i class="bi bi-check2-square me-2"></i> Validasi Pinjam
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="pengembalian.php">
-                        <i class="bi bi-arrow-return-left me-2"></i> Pengembalian
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="laporan.php">
-                        <i class="bi bi-file-earmark-bar-graph me-2"></i> Laporan
-                    </a>
-                </li>
-                <li class="nav-item mt-4 pt-3 border-top border-success">
-                    <a class="nav-link text-warning" href="../logout.php" onclick="return confirm('Yakin ingin keluar dari sistem?');">
-                        <i class="bi bi-box-arrow-left me-2"></i> Logout
-                    </a>
-                </li>
-            </ul>
-        </nav>
+        <?php include __DIR__ . '/sidebar.php'; ?>
 
         <!-- Konten Utama -->
-        <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+        <main class="col-12 col-md-9 ms-md-auto col-lg-10 px-3 px-md-4 py-3 py-md-4">
             <!-- Bar Profil Pengguna -->
-            <?php
-            $src_foto = file_exists('foto-profil.jpeg')
-                ? 'foto-profil.jpeg?v=' . filemtime('foto-profil.jpeg')
-                : 'https://ui-avatars.com/api/?name=' . urlencode($_SESSION['nama_lengkap']) . '&background=0f5132&color=fff';
-            ?>
-            <div class="d-flex justify-content-end align-items-center bg-white px-3 py-2 mb-4 rounded-3 shadow-sm border-bottom no-print">
-                <div class="dropdown">
-                    <a href="#" class="d-flex align-items-center text-decoration-none text-dark" data-bs-toggle="dropdown" aria-expanded="false">
-                        <img src="<?php echo $src_foto; ?>" alt="Foto Profil" class="rounded-circle me-3 border" style="width: 42px; height: 42px; object-fit: cover;">
-                        <div class="text-start me-3 lh-sm">
-                            <div class="fw-bold text-dark" style="font-size: 0.95rem;">
-                                <?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?>
-                            </div>
-                            <small class="text-muted" style="font-size: 0.8rem;">
-                                <?php echo ($_SESSION['role'] == 'admin') ? 'Administrator' : 'Santri'; ?>
-                            </small>
-                        </div>
-                        <i class="bi bi-chevron-down text-muted small"></i>
-                    </a>
-
-                    <ul class="dropdown-menu dropdown-menu-end shadow border-0 mt-2 py-2" style="min-width: 210px;">
-                        <li><h6 class="dropdown-header fw-bold text-secondary">Account</h6></li>
-                        <li>
-                            <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="#" data-bs-toggle="modal" data-bs-target="#modalGantiFoto">
-                                <i class="bi bi-person fs-6"></i> Profil
-                            </a>
-                        </li>
-                        <li>
-                            <a class="dropdown-item py-2 d-flex align-items-center gap-2 text-secondary" href="../logout.php" onclick="return confirm('Yakin ingin keluar dari sistem?');">
-                                <i class="bi bi-box-arrow-left fs-6"></i> Logout
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+            <?php include __DIR__ . '/topbar.php'; ?>
             <!-- Header Halaman -->
-            <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pb-3 mb-4 border-bottom">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-stretch align-items-sm-center gap-2 pb-3 mb-4 border-bottom">
                 <div>
                     <?php if (isset($_SESSION['pesan_error'])) : ?>
                 <div class="alert alert-danger alert-dismissible fade show" role="alert">
@@ -173,11 +74,11 @@ $hasil_transaksi = mysqli_query($koneksi, $query_transaksi);
                 </div>
                 <?php unset($_SESSION['pesan_error']); ?>
             <?php endif; ?>
-                    <h3 class="fw-bold mb-0">Dashboard Admin</h3>
-                    <p class="text-muted mb-0">Ringkasan perpustakaan &mdash; Selamat datang, <strong><?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?></strong>!</p>
+                    <h3 class="fw-bold mb-0 page-header-title">Dashboard Admin</h3>
+                    <p class="text-muted mb-0 page-header-subtitle">Ringkasan perpustakaan &mdash; Selamat datang, <strong><?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?></strong>!</p>
                 </div>
-                <div>
-                    <a href="input-kitab.php" class="btn btn-success">
+                <div class="flex-shrink-0">
+                    <a href="input-kitab.php" class="btn btn-success w-100 w-sm-auto">
                         <i class="bi bi-plus-circle me-1"></i> Tambah Kitab Baru
                     </a>
                 </div>
@@ -254,15 +155,15 @@ $hasil_transaksi = mysqli_query($koneksi, $query_transaksi);
 
             <!-- Tabel Transaksi Peminjaman Terbaru -->
             <div class="card border-0 shadow-sm rounded-3">
-                <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                <div class="card-header bg-white py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
                     <h6 class="mb-0 fw-bold"><i class="bi bi-clock-history me-2 text-success"></i>Transaksi Peminjaman Terbaru</h6>
                     <a href="validasi.php" class="btn btn-sm btn-outline-success">Lihat Semua</a>
                 </div>
-                <div class="card-body">
+                <div class="card-body card-body-responsive">
                     <div class="table-responsive">
-                        <table class="table table-hover align-middle">
+                        <table class="table table-hover align-middle table-mobile-compact mb-0">
                             <thead class="table-light">
-                                <tr>
+                                <tr class="text-nowrap">
                                     <th>Kode</th>
                                     <th>Nama Santri</th>
                                     <th>Judul Kitab</th>
@@ -276,12 +177,12 @@ $hasil_transaksi = mysqli_query($koneksi, $query_transaksi);
                                 <?php if (mysqli_num_rows($hasil_transaksi) > 0) : ?>
                                     <?php while ($row = mysqli_fetch_assoc($hasil_transaksi)) : ?>
                                         <tr>
-                                            <td><span class="fw-semibold">#<?php echo $row['kode_transaksi']; ?></span></td>
-                                            <td><?php echo htmlspecialchars($row['nama_lengkap']); ?></td>
-                                            <td><?php echo htmlspecialchars($row['judul_kitab']); ?></td>
-                                            <td><?php echo date('d M Y', strtotime($row['tanggal_pinjam'])); ?></td>
-                                            <td><?php echo date('d M Y', strtotime($row['tanggal_jatuh_tempo'])); ?></td>
-                                            <td>
+                                            <td class="text-nowrap"><span class="fw-semibold">#<?php echo $row['kode_transaksi']; ?></span></td>
+                                            <td class="text-nowrap"><?php echo htmlspecialchars($row['nama_lengkap']); ?></td>
+                                            <td style="min-width: 160px;"><?php echo htmlspecialchars($row['judul_kitab']); ?></td>
+                                            <td class="text-nowrap"><?php echo date('d M Y', strtotime($row['tanggal_pinjam'])); ?></td>
+                                            <td class="text-nowrap"><?php echo date('d M Y', strtotime($row['tanggal_jatuh_tempo'])); ?></td>
+                                            <td class="text-nowrap">
                                                 <?php if ($row['status'] == 'menunggu') : ?>
                                                     <span class="badge bg-warning text-dark">Menunggu</span>
                                                 <?php elseif ($row['status'] == 'dipinjam') : ?>
@@ -292,7 +193,7 @@ $hasil_transaksi = mysqli_query($koneksi, $query_transaksi);
                                                     <span class="badge bg-danger">Terlambat</span>
                                                 <?php endif; ?>
                                             </td>
-                                            <td>
+                                            <td class="table-actions-nowrap">
                                                 <a href="review-transaksi.php?id=<?php echo $row['id_transaksi']; ?>" class="btn btn-sm btn-primary">
                                                     <i class="bi bi-eye"></i> Review
                                                 </a>

@@ -25,17 +25,18 @@ $foto_profil = file_exists($file_foto)
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Profil Santri - SiPinjam Kitab</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/responsive.css" rel="stylesheet">
 </head>
 <body class="bg-light">
     <nav class="navbar navbar-dark bg-success mb-4">
         <div class="container">
-            <a class="navbar-brand" href="dashboard.php">&larr; Kembali ke Dashboard</a>
+            <a class="navbar-brand fs-6" href="dashboard.php">&larr; Kembali ke Dashboard</a>
         </div>
     </nav>
 
     <div class="container mb-5">
         <div class="row justify-content-center">
-            <div class="col-md-8">
+            <div class="col-12 col-md-10 col-lg-8">
                 <?php
                 if (isset($_SESSION['pesan'])) {
                     echo '<div class="alert alert-success alert-dismissible fade show" role="alert">';
@@ -57,9 +58,9 @@ $foto_profil = file_exists($file_foto)
                     <div class="card-header bg-success text-white">
                         <h5 class="mb-0">Profil Santri</h5>
                     </div>
-                    <div class="card-body">
-                        <div class="row align-items-center">
-                            <div class="col-md-5 text-center mb-3 mb-md-0">
+                    <div class="card-body card-body-responsive">
+                        <div class="row align-items-center g-4">
+                            <div class="col-12 col-md-5 text-center">
                                 <img id="previewFotoSantri" src="<?php echo $foto_profil; ?>" alt="Foto Profil" class="rounded-circle border mb-3" width="130" height="130" style="object-fit: cover;">
 
                                 <form id="formFotoSantri" action="proses-foto.php" method="POST">
@@ -71,32 +72,35 @@ $foto_profil = file_exists($file_foto)
                                     </div>
                                     <button type="submit" class="btn btn-success btn-sm w-100">Simpan Foto</button>
                                 </form>
+                                <hr class="d-md-none mt-4 mb-0">
                             </div>
 
-                            <div class="col-md-7">
-                                <h5 class="text-success">Data Santri</h5>
-                                <table class="table table-borderless table-sm">
-                                    <tr>
-                                        <td width="130">Nama Lengkap</td>
-                                        <td>: <strong><?php echo htmlspecialchars($user['nama_lengkap']); ?></strong></td>
-                                    </tr>
-                                    <tr>
-                                        <td>NIS</td>
-                                        <td>: <?php echo htmlspecialchars($user['nis_nip'] ?? '-'); ?></td>
-                                    </tr>
-                                    <tr>
-                                        <td>Username</td>
-                                        <td>: <?php echo htmlspecialchars($user['username']); ?></td>
-                                    </tr>
-                                    <tr>
-                                        <td>Kamar / Asrama</td>
-                                        <td>: <?php echo htmlspecialchars($user['kamar_asrama'] ?? '-'); ?></td>
-                                    </tr>
-                                    <tr>
-                                        <td>No. HP</td>
-                                        <td>: <?php echo htmlspecialchars($user['no_hp'] ?? '-'); ?></td>
-                                    </tr>
-                                </table>
+                            <div class="col-12 col-md-7">
+                                <h5 class="text-success mb-3">Data Santri</h5>
+                                <div class="table-responsive">
+                                    <table class="table table-borderless table-sm mb-0">
+                                        <tr>
+                                            <td class="text-nowrap align-top" style="width: 120px;">Nama Lengkap</td>
+                                            <td class="break-word-mobile">: <strong><?php echo htmlspecialchars($user['nama_lengkap']); ?></strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-nowrap align-top">NIS</td>
+                                            <td>: <?php echo htmlspecialchars($user['nis_nip'] ?? '-'); ?></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-nowrap align-top">Username</td>
+                                            <td class="break-word-mobile">: <?php echo htmlspecialchars($user['username']); ?></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-nowrap align-top">Kamar / Asrama</td>
+                                            <td class="break-word-mobile">: <?php echo htmlspecialchars($user['kamar_asrama'] ?? '-'); ?></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-nowrap align-top">No. HP</td>
+                                            <td>: <?php echo htmlspecialchars($user['no_hp'] ?? '-'); ?></td>
+                                        </tr>
+                                    </table>
+                                </div>
                             </div>
                         </div>
                     </div>

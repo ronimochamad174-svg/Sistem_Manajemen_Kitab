@@ -40,17 +40,18 @@ $eksemplar    = $data['total_eksemplar'] ?? 0;
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Laporan & Grafik Peminjaman - SiPinjam Kitab</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/responsive.css" rel="stylesheet">
 </head>
 <body class="bg-light">
     <nav class="navbar navbar-dark bg-success mb-4">
         <div class="container">
-            <a class="navbar-brand" href="dashboard.php">&larr; Kembali ke Dashboard</a>
+            <a class="navbar-brand fs-6" href="dashboard.php">&larr; Kembali ke Dashboard</a>
         </div>
     </nav>
 
     <div class="container mb-5">
-        <h3>Laporan Rekapitulasi Peminjaman Kitab</h3>
-        <p>Lihat statistik peminjaman kitab kamu dalam rentang waktu tertentu.</p>
+        <h3 class="page-header-title">Laporan Rekapitulasi Peminjaman Kitab</h3>
+        <p class="page-header-subtitle">Lihat statistik peminjaman kitab kamu dalam rentang waktu tertentu.</p>
 
         <div class="card mb-4">
             <div class="card-body bg-white">
@@ -70,18 +71,20 @@ $eksemplar    = $data['total_eksemplar'] ?? 0;
             </div>
         </div>
 
-        <div class="row">
-            <div class="col-md-8">
-                <div class="card shadow-sm">
-                    <div class="card-header bg-white">Grafik Status Peminjaman Kitab</div>
-                    <div class="card-body">
-                        <canvas id="grafikPinjam"></canvas>
+        <div class="row g-3">
+            <div class="col-12 col-lg-8">
+                <div class="card shadow-sm h-100">
+                    <div class="card-header bg-white fw-semibold">Grafik Status Peminjaman Kitab</div>
+                    <div class="card-body card-body-responsive">
+                        <div class="chart-wrapper-santri">
+                            <canvas id="grafikPinjam"></canvas>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="card shadow-sm">
-                    <div class="card-header bg-white">Ringkasan</div>
+            <div class="col-12 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-header bg-white fw-semibold">Ringkasan</div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item d-flex justify-content-between">
                             Menunggu <span><?php echo $menunggu; ?>x</span>
@@ -130,6 +133,8 @@ $eksemplar    = $data['total_eksemplar'] ?? 0;
                 }]
             },
             options: {
+                responsive: true,
+                maintainAspectRatio: false,
                 scales: {
                     y: {
                         beginAtZero: true,

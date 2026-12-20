@@ -37,22 +37,23 @@ $foto_profil = file_exists($file_foto)
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dashboard Santri - SiPinjam Kitab</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/responsive.css" rel="stylesheet">
 </head>
 <body class="bg-light">
     <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold" href="dashboard.php">SiPinjam Kitab | Santri</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSantri">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSantri" aria-controls="navbarSantri" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarSantri">
-                <ul class="navbar-nav ms-auto align-items-center">
+                <ul class="navbar-nav ms-auto align-items-start align-items-lg-center mt-2 mt-lg-0">
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle d-flex align-items-center text-white" href="#" role="button" data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             <img src="<?php echo $foto_profil; ?>" alt="Foto Profil" class="rounded-circle me-2 border border-light" width="32" height="32" style="object-fit: cover;">
-                            <?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?>
+                            <span class="text-truncate"><?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?></span>
                         </a>
-                        <ul class="dropdown-menu dropdown-menu-end">
+                        <ul class="dropdown-menu dropdown-menu-lg-end">
                             <li><a class="dropdown-item" href="profil.php">Profil &amp; Ganti Foto</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li>
@@ -88,23 +89,25 @@ $foto_profil = file_exists($file_foto)
         }
         ?>
 
-        <h3>Selamat Datang, <?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?>!</h3>
-        <p class="text-muted">Ajukan peminjaman kitab pesantren dan pantau status pengembalian Anda di sini.</p>
+        <h3 class="page-header-title">Selamat Datang, <?php echo htmlspecialchars($_SESSION['nama_lengkap']); ?>!</h3>
+        <p class="text-muted page-header-subtitle">Ajukan peminjaman kitab pesantren dan pantau status pengembalian Anda di sini.</p>
 
-        <a href="input-pinjam.php" class="btn btn-success mb-3">+ Ajukan Peminjaman Kitab</a>
-        <a href="laporan.php" class="btn btn-info mb-3 text-white">Lihat Grafik Laporan</a>
-        <a href="profil.php" class="btn btn-outline-secondary mb-3">Profil Saya</a>
+        <div class="d-grid d-sm-flex flex-sm-wrap gap-2 mb-4">
+            <a href="input-pinjam.php" class="btn btn-success">+ Ajukan Peminjaman Kitab</a>
+            <a href="laporan.php" class="btn btn-info text-white">Lihat Grafik Laporan</a>
+            <a href="profil.php" class="btn btn-outline-secondary">Profil Saya</a>
+        </div>
 
         <!-- Tabel Riwayat Peminjaman Santri -->
         <div class="card shadow-sm mb-4">
             <div class="card-header bg-white">
                 <h5 class="mb-0">Riwayat Peminjaman Saya</h5>
             </div>
-            <div class="card-body">
+            <div class="card-body card-body-responsive">
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover align-middle">
+                    <table class="table table-striped table-hover align-middle table-mobile-compact mb-0">
                         <thead>
-                            <tr>
+                            <tr class="text-nowrap">
                                 <th>Kode</th>
                                 <th>Judul Kitab</th>
                                 <th>Jml</th>
@@ -118,15 +121,15 @@ $foto_profil = file_exists($file_foto)
                         <tbody>
                             <?php while ($trx = mysqli_fetch_assoc($hasil_pinjam)) : ?>
                                 <tr>
-                                    <td>#<?php echo $trx['kode_transaksi']; ?></td>
-                                    <td>
+                                    <td class="text-nowrap">#<?php echo $trx['kode_transaksi']; ?></td>
+                                    <td style="min-width: 170px;">
                                         <strong><?php echo htmlspecialchars($trx['judul_kitab']); ?></strong><br>
                                         <small class="text-muted"><?php echo htmlspecialchars($trx['kode_kitab']); ?> | <?php echo htmlspecialchars($trx['lokasi_rak'] ?? '-'); ?></small>
                                     </td>
-                                    <td><?php echo $trx['jumlah_pinjam']; ?></td>
-                                    <td><?php echo date('d M Y', strtotime($trx['tanggal_pinjam'])); ?></td>
-                                    <td><?php echo date('d M Y', strtotime($trx['tanggal_jatuh_tempo'])); ?></td>
-                                    <td>
+                                    <td class="text-center text-nowrap"><?php echo $trx['jumlah_pinjam']; ?></td>
+                                    <td class="text-nowrap"><?php echo date('d M Y', strtotime($trx['tanggal_pinjam'])); ?></td>
+                                    <td class="text-nowrap"><?php echo date('d M Y', strtotime($trx['tanggal_jatuh_tempo'])); ?></td>
+                                    <td class="text-nowrap">
                                         <?php if ($trx['status'] == 'menunggu') : ?>
                                             <span class="badge bg-warning text-dark">Menunggu</span>
                                         <?php elseif ($trx['status'] == 'dipinjam') : ?>
@@ -137,7 +140,7 @@ $foto_profil = file_exists($file_foto)
                                             <span class="badge bg-danger">Terlambat</span>
                                         <?php endif; ?>
                                     </td>
-                                    <td>
+                                    <td style="min-width: 150px;">
                                         <?php
                                         if (!empty($trx['keterangan'])) {
                                             echo '<small class="text-primary fst-italic">"' . htmlspecialchars($trx['keterangan']) . '"</small>';
@@ -146,7 +149,7 @@ $foto_profil = file_exists($file_foto)
                                         }
                                         ?>
                                     </td>
-                                    <td>
+                                    <td class="table-actions-nowrap">
                                         <?php if ($trx['status'] == 'menunggu') : ?>
                                             <a href="edit-pinjam.php?id=<?php echo $trx['id_transaksi']; ?>" class="btn btn-warning btn-sm">Edit</a>
                                             <a href="../proses-hapus.php?tipe=pinjam&id=<?php echo $trx['id_transaksi']; ?>" class="btn btn-danger btn-sm"
@@ -178,11 +181,11 @@ $foto_profil = file_exists($file_foto)
             <div class="card-header bg-white">
                 <h5 class="mb-0">Katalog Kitab Tersedia</h5>
             </div>
-            <div class="card-body">
+            <div class="card-body card-body-responsive">
                 <div class="table-responsive">
-                    <table class="table table-hover align-middle">
+                    <table class="table table-hover align-middle table-mobile-compact mb-0">
                         <thead>
-                            <tr>
+                            <tr class="text-nowrap">
                                 <th>Kode</th>
                                 <th>Judul Kitab</th>
                                 <th>Kategori</th>
@@ -195,17 +198,17 @@ $foto_profil = file_exists($file_foto)
                         <tbody>
                             <?php while ($k = mysqli_fetch_assoc($hasil_kitab)) : ?>
                                 <tr>
-                                    <td><code><?php echo htmlspecialchars($k['kode_kitab']); ?></code></td>
-                                    <td><?php echo htmlspecialchars($k['judul_kitab']); ?></td>
-                                    <td><?php echo htmlspecialchars($k['nama_kategori']); ?></td>
-                                    <td><?php echo htmlspecialchars($k['pengarang'] ?? '-'); ?></td>
-                                    <td><?php echo htmlspecialchars($k['lokasi_rak'] ?? '-'); ?></td>
-                                    <td>
+                                    <td class="text-nowrap"><code><?php echo htmlspecialchars($k['kode_kitab']); ?></code></td>
+                                    <td style="min-width: 160px;"><?php echo htmlspecialchars($k['judul_kitab']); ?></td>
+                                    <td class="text-nowrap"><?php echo htmlspecialchars($k['nama_kategori']); ?></td>
+                                    <td style="min-width: 140px;"><?php echo htmlspecialchars($k['pengarang'] ?? '-'); ?></td>
+                                    <td class="text-nowrap"><?php echo htmlspecialchars($k['lokasi_rak'] ?? '-'); ?></td>
+                                    <td class="text-center text-nowrap">
                                         <span class="badge <?php echo ($k['stok_tersedia'] > 0) ? 'bg-success' : 'bg-danger'; ?>">
                                             <?php echo $k['stok_tersedia']; ?>
                                         </span>
                                     </td>
-                                    <td>
+                                    <td class="table-actions-nowrap">
                                         <?php if ($k['stok_tersedia'] > 0) : ?>
                                             <a href="input-pinjam.php?id_kitab=<?php echo $k['id_kitab']; ?>" class="btn btn-success btn-sm">Pinjam</a>
                                         <?php else : ?>
